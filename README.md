@@ -38,7 +38,7 @@
 
 1. Copy your preferred flavor(s) from [`themes/`](./themes/) to:
 ```
-~/Library/Developer/Xcode/UserData/FontAndColorThemes
+~/Library/Developer/Xcode/UserData/FontAndColorThemes/
 ```
 2. Go to **Xcode** > **Preferences** (<kbd>Command</kbd> + <kbd>,</kbd>), choose the **Themes** tab, and select your desired Catppuccin theme.
 
