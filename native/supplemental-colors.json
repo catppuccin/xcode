@@ -1,0 +1,26 @@
+{
+  "latte": {
+    "name": "Latte",
+    "dark": false,
+    "lavender": "#7287fd",
+    "red": "#d20f39"
+  },
+  "frappe": {
+    "name": "Frapp\u00e9",
+    "dark": true,
+    "lavender": "#babbf1",
+    "red": "#e78284"
+  },
+  "macchiato": {
+    "name": "Macchiato",
+    "dark": true,
+    "lavender": "#b7bdf8",
+    "red": "#ed8796"
+  },
+  "mocha": {
+    "name": "Mocha",
+    "dark": true,
+    "lavender": "#b4befe",
+    "red": "#f38ba8"
+  }
+}

@@ -1,0 +1,625 @@
+{
+  "fileVersion": 1,
+  "recipe": {
+    "background": {
+      "customColor": {
+        "chroma": {
+          "exact": 0.032391298747
+        },
+        "gamut": "sRGB",
+        "hue": {
+          "radians": 4.795432575167
+        },
+        "lightness": {
+          "exact": 0.329073999893
+        },
+        "opacity": 1
+      }
+    },
+    "colorScheme": "dark",
+    "palette": {
+      "colorOverrides": {
+        "plainText": {
+          "color": {
+            "chroma": {
+              "exact": 0.052553260167
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.770811479409
+            },
+            "lightness": {
+              "exact": 0.861915898237
+            },
+            "opacity": 1
+          }
+        },
+        "comment": {
+          "color": {
+            "chroma": {
+              "exact": 0.046369806353
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.778308554278
+            },
+            "lightness": {
+              "exact": 0.696974150107
+            },
+            "opacity": 1
+          }
+        },
+        "commentEmphasized": {
+          "color": {
+            "chroma": {
+              "exact": 0.046369806353
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.778308554278
+            },
+            "lightness": {
+              "exact": 0.696974150107
+            },
+            "opacity": 1
+          }
+        },
+        "markdown": {
+          "color": {
+            "chroma": {
+              "exact": 0.046369806353
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.778308554278
+            },
+            "lightness": {
+              "exact": 0.696974150107
+            },
+            "opacity": 1
+          }
+        },
+        "markdownEmphasized": {
+          "color": {
+            "chroma": {
+              "exact": 0.046369806353
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.778308554278
+            },
+            "lightness": {
+              "exact": 0.696974150107
+            },
+            "opacity": 1
+          }
+        },
+        "keyword": {
+          "color": {
+            "chroma": {
+              "exact": 0.11077095182
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 5.440952472895
+            },
+            "lightness": {
+              "exact": 0.764753045089
+            },
+            "opacity": 1
+          }
+        },
+        "keyword.attribute": {
+          "color": {
+            "chroma": {
+              "exact": 0.072960645267
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 3.222662320405
+            },
+            "lightness": {
+              "exact": 0.782980299376
+            },
+            "opacity": 1
+          }
+        },
+        "string": {
+          "color": {
+            "chroma": {
+              "exact": 0.107060939631
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 2.328127999367
+            },
+            "lightness": {
+              "exact": 0.812373900724
+            },
+            "opacity": 1
+          }
+        },
+        "string.regex": {
+          "color": {
+            "chroma": {
+              "exact": 0.089242041466
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 5.868902141902
+            },
+            "lightness": {
+              "exact": 0.850368704187
+            },
+            "opacity": 1
+          }
+        },
+        "number": {
+          "color": {
+            "chroma": {
+              "exact": 0.110571562951
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 0.832982691663
+            },
+            "lightness": {
+              "exact": 0.772722337532
+            },
+            "opacity": 1
+          }
+        },
+        "number.character": {
+          "color": {
+            "chroma": {
+              "exact": 0.107060939631
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 2.328127999367
+            },
+            "lightness": {
+              "exact": 0.812373900724
+            },
+            "opacity": 1
+          }
+        },
+        "link": {
+          "color": {
+            "chroma": {
+              "exact": 0.104443523925
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.636697385458
+            },
+            "lightness": {
+              "exact": 0.742010112695
+            },
+            "opacity": 1
+          }
+        },
+        "preprocessor": {
+          "color": {
+            "chroma": {
+              "exact": 0.072960645267
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 3.222662320405
+            },
+            "lightness": {
+              "exact": 0.782980299376
+            },
+            "opacity": 1
+          }
+        },
+        "preprocessor.macro": {
+          "color": {
+            "chroma": {
+              "exact": 0.104443523925
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.636697385458
+            },
+            "lightness": {
+              "exact": 0.742010112695
+            },
+            "opacity": 1
+          }
+        },
+        "preprocessor.macroSystem": {
+          "color": {
+            "chroma": {
+              "exact": 0.104443523925
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.636697385458
+            },
+            "lightness": {
+              "exact": 0.742010112695
+            },
+            "opacity": 1
+          }
+        },
+        "typeDeclaration": {
+          "color": {
+            "chroma": {
+              "exact": 0.079543471606
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 1.456855169322
+            },
+            "lightness": {
+              "exact": 0.844316469979
+            },
+            "opacity": 1
+          }
+        },
+        "memberDeclaration": {
+          "color": {
+            "chroma": {
+              "exact": 0.052553260167
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.770811479409
+            },
+            "lightness": {
+              "exact": 0.861915898237
+            },
+            "opacity": 1
+          }
+        },
+        "projectType": {
+          "color": {
+            "chroma": {
+              "exact": 0.079543471606
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 1.456855169322
+            },
+            "lightness": {
+              "exact": 0.844316469979
+            },
+            "opacity": 1
+          }
+        },
+        "projectType.class": {
+          "color": {
+            "chroma": {
+              "exact": 0.079543471606
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 1.456855169322
+            },
+            "lightness": {
+              "exact": 0.844316469979
+            },
+            "opacity": 1
+          }
+        },
+        "projectType.type": {
+          "color": {
+            "chroma": {
+              "exact": 0.079543471606
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 1.456855169322
+            },
+            "lightness": {
+              "exact": 0.844316469979
+            },
+            "opacity": 1
+          }
+        },
+        "projectMember": {
+          "color": {
+            "chroma": {
+              "exact": 0.104443523925
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.636697385458
+            },
+            "lightness": {
+              "exact": 0.742010112695
+            },
+            "opacity": 1
+          }
+        },
+        "projectMember.function": {
+          "color": {
+            "chroma": {
+              "exact": 0.104443523925
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.636697385458
+            },
+            "lightness": {
+              "exact": 0.742010112695
+            },
+            "opacity": 1
+          }
+        },
+        "projectMember.constant": {
+          "color": {
+            "chroma": {
+              "exact": 0.110571562951
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 0.832982691663
+            },
+            "lightness": {
+              "exact": 0.772722337532
+            },
+            "opacity": 1
+          }
+        },
+        "projectMember.variable": {
+          "color": {
+            "chroma": {
+              "exact": 0.052553260167
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.770811479409
+            },
+            "lightness": {
+              "exact": 0.861915898237
+            },
+            "opacity": 1
+          }
+        },
+        "otherType": {
+          "color": {
+            "chroma": {
+              "exact": 0.079543471606
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 1.456855169322
+            },
+            "lightness": {
+              "exact": 0.844316469979
+            },
+            "opacity": 1
+          }
+        },
+        "otherType.class": {
+          "color": {
+            "chroma": {
+              "exact": 0.079543471606
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 1.456855169322
+            },
+            "lightness": {
+              "exact": 0.844316469979
+            },
+            "opacity": 1
+          }
+        },
+        "otherType.type": {
+          "color": {
+            "chroma": {
+              "exact": 0.079543471606
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 1.456855169322
+            },
+            "lightness": {
+              "exact": 0.844316469979
+            },
+            "opacity": 1
+          }
+        },
+        "otherMember": {
+          "color": {
+            "chroma": {
+              "exact": 0.104443523925
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.636697385458
+            },
+            "lightness": {
+              "exact": 0.742010112695
+            },
+            "opacity": 1
+          }
+        },
+        "otherMember.function": {
+          "color": {
+            "chroma": {
+              "exact": 0.104443523925
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.636697385458
+            },
+            "lightness": {
+              "exact": 0.742010112695
+            },
+            "opacity": 1
+          }
+        },
+        "otherMember.constant": {
+          "color": {
+            "chroma": {
+              "exact": 0.110571562951
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 0.832982691663
+            },
+            "lightness": {
+              "exact": 0.772722337532
+            },
+            "opacity": 1
+          }
+        },
+        "otherMember.variable": {
+          "color": {
+            "chroma": {
+              "exact": 0.052553260167
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.770811479409
+            },
+            "lightness": {
+              "exact": 0.861915898237
+            },
+            "opacity": 1
+          }
+        },
+        "selectedTextBackgroundColor": {
+          "colorWithOpacity": {
+            "chroma": {
+              "exact": 0.036661432859
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.764151948114
+            },
+            "lightness": {
+              "exact": 0.460056601318
+            },
+            "opacity": 1
+          }
+        },
+        "insertionPointColor": {
+          "color": {
+            "chroma": {
+              "exact": 0.048282862787
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.790450489042
+            },
+            "lightness": {
+              "exact": 0.752383812929
+            },
+            "opacity": 1
+          }
+        },
+        "currentLineHighlight": {
+          "colorWithOpacity": {
+            "chroma": {
+              "exact": 0.034239261524
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.81536217315
+            },
+            "lightness": {
+              "exact": 0.394918842239
+            },
+            "opacity": 1
+          }
+        },
+        "invisibles": {
+          "color": {
+            "chroma": {
+              "exact": 0.038589559596
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 4.78218824235
+            },
+            "lightness": {
+              "exact": 0.521117163069
+            },
+            "opacity": 1
+          }
+        },
+        "diffAddition": {
+          "color": {
+            "chroma": {
+              "exact": 0.107060939631
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 2.328127999367
+            },
+            "lightness": {
+              "exact": 0.812373900724
+            },
+            "opacity": 1
+          }
+        },
+        "diffDeletion": {
+          "color": {
+            "chroma": {
+              "exact": 0.124368139908
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 0.338348082029
+            },
+            "lightness": {
+              "exact": 0.717098717709
+            },
+            "opacity": 1
+          }
+        },
+        "debugger": {
+          "color": {
+            "chroma": {
+              "exact": 0.107060939631
+            },
+            "gamut": "sRGB",
+            "hue": {
+              "radians": 2.328127999367
+            },
+            "lightness": {
+              "exact": 0.812373900724
+            },
+            "opacity": 1
+          }
+        }
+      },
+      "primary": {
+        "custom": {
+          "chroma": {
+            "exact": 0.07588274484
+          },
+          "gamut": "sRGB",
+          "hue": {
+            "radians": 4.952205913459
+          },
+          "lightness": {
+            "exact": 0.809899266239
+          },
+          "opacity": 1
+        }
+      },
+      "secondary": {
+        "custom": {
+          "chroma": {
+            "exact": 0.032391298747
+          },
+          "gamut": "sRGB",
+          "hue": {
+            "radians": 4.795432575167
+          },
+          "lightness": {
+            "exact": 0.329073999893
+          },
+          "opacity": 1
+        }
+      }
+    }
+  }
+}
